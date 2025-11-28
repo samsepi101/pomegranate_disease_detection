@@ -1,0 +1,36 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins-dependencies
+
+# Android
+android/app/build/
+android/.gradle/
+android/build/
+
+# iOS
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework
+
+# Desktop builds
+windows/build/
+linux/build/
+macos/build/
+
+# YOLO training outputs (optional if you want small repo)
+*.pt
+runs/
+weights/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Dataset folders
+pomegranate_dataset/
+final_dataset/

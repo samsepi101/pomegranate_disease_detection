@@ -1,0 +1,14 @@
+train classes (5): ['Alternaria', 'Anthracnose', 'Bacterial_Blight', 'Cercospora', 'Healthy']
+val classes (5): ['Alternaria', 'Anthracnose', 'Bacterial_Blight', 'Cercospora', 'Healthy']
+test classes (5): ['Alternaria', 'Anthracnose', 'Bacterial_Blight', 'Cercospora', 'Healthy']
+
+Train counts per class:
+  Alternaria: 1160 (has_aug=True)
+  Anthracnose: 1160 (has_aug=True)
+  Bacterial_Blight: 1160 (has_aug=True)
+  Cercospora: 1160 (has_aug=True)
+  Healthy: 1160 (has_aug=False)
+Target (max) = 1160
+PASS: All train classes balanced to max_count.
+
+dataset.yaml found: final_dataset\dataset.yaml
